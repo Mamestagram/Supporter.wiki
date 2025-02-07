@@ -82,7 +82,9 @@ The feature to use the Bancho leaderboard on Mamestagram as well.
 </p>
 
 > [!NOTE]
-> This feature can be changed at any time with the **!lb bancho <on/off>** command.
+> This feature can be changed at any time with the _**!lb bancho <on/off>**_ command.
+
+<br>
 
 ### 3.2 Expanded Friend Leaderboard
 #### About this feature
@@ -106,7 +108,9 @@ By using this feature, you can change the friend leaderboard to various other le
 </p>
 
 > [!NOTE]
-> The leaderboard display can be changed with the **!lb friend <bancho/clan/fail/friend>** command.
+> The leaderboard display can be changed with the _**!lb friend <bancho/clan/fail/friend>**_ command.
+
+<br>
 
 ### 3.3 Customization of Leaderboard Display Count
 #### About this feature
@@ -122,4 +126,4 @@ A feature that allows you to adjust the number of leaderboard entries.
 </p>
 
 > [!NOTE]
-> The display count can be changed with the **!lb size <100-500>** command.
+> The display count can be changed with the _**!lb size <100-500>**_ command.

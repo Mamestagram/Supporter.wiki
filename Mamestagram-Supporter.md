@@ -127,3 +127,18 @@ A feature that allows you to adjust the number of leaderboard entries.
 
 > [!NOTE]
 > The display count can be changed with the _**!lb size <100-500>**_ command.
+
+<br>
+
+### 3.4 Specific Score Wipe for Maps
+#### About this feature
+This feature allows you to delete the highest score or all scores of the currently playing beatmap.
+
+---
+#### Features
+* Delete all scores of the beatmap
+* Delete the top score of the beatmap
+---
+
+> [!NOTE]
+> Executing the _**!wipe <top/all>**_ command after moving to the beatmap you want to delete scores from will remove the scores.

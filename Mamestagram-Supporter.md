@@ -177,7 +177,7 @@ Instead of PP, rankings will be based entirely on scores on your profile. During
 ## 4. How can I get a supporter?
 You need to subscribe to Mamestagram's monthly membership on a donation website called Ko-fi! <br>
 Once you join the membership, a supporter will be automatically assigned to your account. <br><br>
-Even if you cancel the membership immediately, it will remain active until the end of the month.
+Even if you cancel your membership immediately, your supporter status will be maintained until the same day of the next month after joining.
 
 ### 4.1 Prices
 

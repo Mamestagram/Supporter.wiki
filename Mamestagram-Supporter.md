@@ -120,3 +120,6 @@ A feature that allows you to adjust the number of leaderboard entries.
 <p align="center">
   <img src="https://github.com/Mamestagram/Supporter/blob/main/lb-size.png" width="560" />
 </p>
+
+> [!NOTE]
+> The display count can be changed with the **!lb size <100-500>** command.

@@ -104,7 +104,7 @@ By using this feature, you can change the friend leaderboard to various other le
 </p>
 <p align="center">
   <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/fl-clan.png" width="280" />
-  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/fl-clan.png" width="280" />
+  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/fl-fail.png" width="280" />
 </p>
 
 > [!NOTE]

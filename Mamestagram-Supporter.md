@@ -78,7 +78,7 @@ The feature to use the Bancho leaderboard on Mamestagram as well.
 <p align="center">
   <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-global.png" width="280" />
   <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-mods.png" width="280" />
-  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-replay.png" width="560"/>
+  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-replay.png" width="620"/>
 </p>
 
 > [!NOTE]
@@ -107,3 +107,16 @@ By using this feature, you can change the friend leaderboard to various other le
 
 > [!NOTE]
 > The leaderboard display can be changed with the **!lb friend <bancho/clan/fail/friend>** command.
+
+### 3.3 Customization of Leaderboard Display Count
+#### About this feature
+A feature that allows you to adjust the number of leaderboard entries.
+
+---
+#### Feature
+* The number of players displayed on the leaderboard can be freely changed within the range of 100 to 500.
+---
+#### Screenshot
+<p align="center">
+  <img src="https://github.com/Mamestagram/Supporter/blob/main/lb-size.png" width="560" />
+</p>

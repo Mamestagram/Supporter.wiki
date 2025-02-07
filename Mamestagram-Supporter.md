@@ -142,3 +142,24 @@ This feature allows you to delete the highest score or all scores of the current
 
 > [!NOTE]
 > Executing the _**!wipe <top/all>**_ command after moving to the beatmap you want to delete scores from will remove the scores.
+
+<br>
+
+### 3.5 Score-based Ranking Display
+#### About this feature
+Instead of PP, rankings will be based entirely on scores on your profile. During gameplay, the ranking will also be adjusted based on scores rather than PP!
+
+---
+#### Features
+* Display a score-based ranking panel
+* Display/reflect a score-based profile and ranking
+---
+
+#### Screenshot
+
+<p align="center">
+  <img src="https://github.com/Mamestagram/Supporter/blob/main/score-rankpanel.png" width="560" />
+</p>
+
+> [!NOTE]
+> Switch modes using the _**!gamemode <score/pp>**_ command.

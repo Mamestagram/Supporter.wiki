@@ -163,3 +163,10 @@ Instead of PP, rankings will be based entirely on scores on your profile. During
 
 > [!NOTE]
 > Switch modes using the _**!gamemode <score/pp>**_ command.
+
+<br>
+
+### 3.6 Web features
+
+> [!NOTE]
+> Currently in development. Scheduled for release soon..

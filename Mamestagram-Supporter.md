@@ -6,6 +6,8 @@
   <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/mamesosu_background.png" width="60%" alt="Mamestagram Supporter" />
 </div>
 
+<hr>
+
 ## Table of Contents
 
 1. [Introduction](#1-introduction)

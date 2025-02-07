@@ -181,7 +181,7 @@ Even if you cancel the membership immediately, it will remain active until the e
 
 ### 4.1 Prices
 
-You can purchase 1 month of Mamestagram Supporter for $5.<br>
+You can purchase **1 month of Mamestagram Supporter for $5**.<br>
 A discount will be applied when purchasing multiple months as shown below.
 
 <div align="center">

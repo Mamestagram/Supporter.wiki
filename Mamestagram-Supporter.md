@@ -181,11 +181,28 @@ Even if you cancel the membership immediately, it will remain active until the e
 
 ### 4.1 Prices
 
+You can purchase 1 month of Mamestagram Supporter for $5.<br>
+A discount will be applied when purchasing multiple months as shown below.
+
 <div align="center">
 
-|Month|Price|Discount|
+|Monthly Support Amount|For X months|Discount|
 |---|---|---|
-|1|$5|0%|
-|2|$10|0%|
-|3|
+|$5|1|0%|
+|$10|2|0%|
+|$15|3|0%|
+|$20|4|0%|
+|$25|6|20%|
+|$30|7|20%|
+|$35|8|20%|
+|$40|9|20%|
+|$45|10|20%|
+|$50|12|20%|
 </div>
+
+### 4.2 I'm convinced! :D
+Press **Support Now!** to purchase a supporter right away!
+
+<h2 align="center">
+  <a href="https://ko-fi.com/summary/0a488906-5c1f-49cd-990c-a8d096d46a2c">[Support Now!]</a>
+</h2>

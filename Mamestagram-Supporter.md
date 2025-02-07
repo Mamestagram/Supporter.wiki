@@ -202,8 +202,13 @@ A discount will be applied when purchasing multiple months as shown below.
 |$50|12|20%|
 </div>
 
-### 4.2 I'm convinced! :D
-Press **Support Now!** to purchase a supporter right away!
+<h2 align="center">
+I'm convinced! :D
+</h2>
+
+<p align="center">
+Press <em>Support Now!</em> to purchase a supporter right away!
+</p>
 
 <h2 align="center">
   <a href="https://ko-fi.com/summary/0a488906-5c1f-49cd-990c-a8d096d46a2c">[Support Now!]</a>

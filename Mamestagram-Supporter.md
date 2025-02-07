@@ -11,6 +11,7 @@
 1. [Introduction](#1-introduction)
 2. [Why should I support Mamestagram?](#2-why-should-i-support-mamestagram)
 3. [What perks do I get?](#3-what-perks-do-i-get)
+4. [How can I get a supporter?](#4-how-can-i-get-a-supporter)
 
 ## 1. Introduction
 
@@ -170,3 +171,5 @@ Instead of PP, rankings will be based entirely on scores on your profile. During
 
 > [!NOTE]
 > Currently in development. Scheduled for release soon..
+
+## 4. How can I get a supporter?

@@ -211,5 +211,5 @@ Press <em>Support Now!</em> to purchase a supporter right away!
 </p>
 
 <h2 align="center">
-  <a href="https://ko-fi.com/summary/0a488906-5c1f-49cd-990c-a8d096d46a2c">[Support Now!]</a>
+  <a href="https://ko-fi.com/mamestagram">[Support Now!]</a>
 </h2>

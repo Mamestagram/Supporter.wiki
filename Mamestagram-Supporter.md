@@ -184,23 +184,7 @@ Even if you cancel your membership immediately, your supporter status will be ma
 ### 4.1 Prices
 
 You can purchase **1 month of Mamestagram Supporter for $5**.<br>
-A discount will be applied when purchasing multiple months as shown below.
-
-<div align="center">
-
-|Monthly Support Amount|For X months|Discount|
-|---|---|---|
-|$5|1|0%|
-|$10|2|0%|
-|$15|3|0%|
-|$20|4|0%|
-|$25|6|20%|
-|$30|7|20%|
-|$35|8|20%|
-|$40|9|20%|
-|$45|10|20%|
-|$50|12|20%|
-</div>
+A discount of 8% will be applied for purchases over $10 when buying multiple months!
 
 <h2 align="center">
 I'm convinced! :D

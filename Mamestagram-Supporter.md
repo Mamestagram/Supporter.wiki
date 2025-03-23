@@ -74,6 +74,7 @@ The feature to use the Bancho leaderboard on Mamestagram as well.
 ---
 #### Features
 * Retrieve the Bancho leaderboard for up to 100 players
+* Estimated Bancho rank on your Mamestagram profile’s pp
 * Rankings by mod
 * Play replays
 ---

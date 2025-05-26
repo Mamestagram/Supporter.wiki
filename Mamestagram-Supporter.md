@@ -67,30 +67,7 @@
 
 ## 3. What perks do I get?
 
-### 3.1 Bancho Leaderboard
-#### About this feature
-The feature to use the Bancho leaderboard on Mamestagram as well.
-
----
-#### Features
-* Retrieve the Bancho leaderboard for up to 100 players
-* Estimated Bancho rank on your Mamestagram profile’s pp
-* Rankings by mod
-* Play replays
----
-#### Screenshots
-<p align="center">
-  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-global.png" width="280" />
-  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-mods.png" width="280" />
-  <img src="https://github.com/Mamestagram/Mamestagram-Supporter/blob/main/bancho-lb-replay.png" width="620"/>
-</p>
-
-> [!NOTE]
-> This feature can be changed at any time with the _**!lb bancho <on/off>**_ command.
-
-<br>
-
-### 3.2 Expanded Friend Leaderboard
+### 3.1 Expanded Friend Leaderboard
 #### About this feature
 By using this feature, you can change the friend leaderboard to various other leaderboards.
 
@@ -116,7 +93,7 @@ By using this feature, you can change the friend leaderboard to various other le
 
 <br>
 
-### 3.3 Customization of Leaderboard Display Count
+### 3.2 Customization of Leaderboard Display Count
 #### About this feature
 A feature that allows you to adjust the number of leaderboard entries.
 
@@ -134,7 +111,7 @@ A feature that allows you to adjust the number of leaderboard entries.
 
 <br>
 
-### 3.4 Specific Score Wipe for Maps
+### 3.3 Specific Score Wipe for Maps
 #### About this feature
 This feature allows you to delete the highest score or all scores of the currently playing beatmap.
 
@@ -149,7 +126,7 @@ This feature allows you to delete the highest score or all scores of the current
 
 <br>
 
-### 3.5 Score-based Ranking Display
+### 3.4 Score-based Ranking Display
 #### About this feature
 Instead of PP, rankings will be based entirely on scores on your profile. During gameplay, the ranking will also be adjusted based on scores rather than PP!
 
@@ -170,7 +147,7 @@ Instead of PP, rankings will be based entirely on scores on your profile. During
 
 <br>
 
-### 3.6 Web features
+### 3.5 Web features
 
 > [!NOTE]
 > Currently in development. Scheduled for release soon..
